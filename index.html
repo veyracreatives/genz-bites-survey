@@ -133,6 +133,21 @@ textarea{min-height:140px;resize:vertical}
 @keyframes draw{to{stroke-dashoffset:0}}
 .sec .num{animation:rise .7s .35s both}.sec h2{animation:rise .7s .5s both}.sec p{animation:rise .7s .65s both}
 .fine{font-size:13px;color:var(--mute);margin-top:22px;max-width:560px}
+.endact{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.endact .btn{min-height:48px;padding:0 22px;font-size:15px}
+.endact .wa{background:#25d366;color:#06240f;text-decoration:none}
+.shared{font-size:13px;color:var(--mus);margin-top:10px;min-height:18px}
+.myans{margin-top:22px;display:grid;gap:10px;scroll-margin-top:84px}
+.myans[hidden]{display:none}
+.ma{padding:14px 16px;border-radius:16px;background:var(--glass);border:1px solid var(--line)}
+.ma .mq{font-size:13px;color:var(--mute);line-height:1.4}
+.ma .mv{font-weight:600;font-size:15px;margin-top:4px;line-height:1.4;overflow-wrap:anywhere}
+.ma ul{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:4px}
+.ma li{font-size:14px;line-height:1.4;display:flex;justify-content:space-between;gap:12px}
+.ma li b{font-weight:700;color:var(--mus);text-align:right;flex:none;max-width:45%}
+body.ended .top{background:linear-gradient(var(--bg) 65%,transparent)}
+body.ended .hint{display:none}
+@media(max-width:520px){.endact .btn{flex:1 1 100%;justify-content:center}}
 </style>
 <main class="stage" id="stage"><div class="card" id="card"></div></main>
 
@@ -281,10 +296,33 @@ async function submit(stopped){
     card.classList.remove("out");
     card.innerHTML= stopped
       ? `<div class="part"><h2>Thanks for stopping by.</h2><p>This one is only for 18–29 year olds who use Instagram or YouTube, so there's nothing more to answer. Have a great day.</p></div>`
-      : `<div class="part"><div class="num">✦</div><h2>Order received.</h2><p>Your answers are in. Thank you! If you have a minute, share this survey with friends aged 18–29.</p></div>`;
+      : `<div class="part"><div class="num">✦</div><h2>Order received.</h2><p>Your answers are in. Thank you! If you have a minute, share this survey with friends aged 18–29.</p><div class="endact"><button type="button" class="btn go" id="shareBtn">Send to your friends ↗</button><a class="btn wa" id="waBtn" target="_blank" rel="noopener">WhatsApp</a><button type="button" class="btn ghost" id="ansBtn" aria-expanded="false" aria-controls="myans">View your answers</button></div><div class="shared" id="shared" role="status"></div><div class="myans" id="myans" hidden>${answersHTML()}</div></div>`;
     card.classList.remove("in"); void card.offsetWidth; card.classList.add("in");
-    if(!stopped) confetti();
+    document.body.classList.add("ended");
+    if(!stopped){ confetti(); wireEnd(); }
   },300);
+}
+
+// end screen: view own answers + share survey
+const SURVEY_URL="https://veyracreatives.github.io/genz-bites-survey/";
+const SHARE_TEXT="Quick 6-minute anonymous survey for 18–29 year olds: does a Reel make you hungry? Take it here:";
+function answersHTML(){
+  const fmt=v=>Array.isArray(v)?v.join(", "):(v||"—");
+  return steps.filter(s=>s.id||s.gid).map(s=>{
+    if(s.k==="grid") return `<div class="ma"><div class="mq">${esc(s.kick)} · ${esc(s.t)}</div><ul>${s.rows.map(([id,r])=>`<li><span>${esc(r)}</span><b>${esc(fmt(ans[id]))}</b></li>`).join("")}</ul></div>`;
+    if(ans[s.id]===undefined) return "";
+    return `<div class="ma"><div class="mq">${esc(s.t)}</div><div class="mv">${esc(fmt(ans[s.id])||"Skipped")}</div></div>`;
+  }).join("");
+}
+function wireEnd(){
+  const out=$("#shared"), list=$("#myans"), ab=$("#ansBtn");
+  $("#waBtn").href="https://wa.me/?text="+encodeURIComponent(SHARE_TEXT+" "+SURVEY_URL);
+  ab.addEventListener("click",()=>{ const open=list.hidden; list.hidden=!open; ab.setAttribute("aria-expanded",open); ab.textContent=open?"Hide your answers":"View your answers"; if(open) list.scrollIntoView({behavior:"smooth",block:"start"}); });
+  $("#shareBtn").addEventListener("click",async()=>{
+    if(navigator.share){ try{ await navigator.share({title:"Gen Z Bites survey",text:SHARE_TEXT,url:SURVEY_URL}); return; }catch(e){ if(e.name==="AbortError") return; } }
+    try{ await navigator.clipboard.writeText(SHARE_TEXT+" "+SURVEY_URL); out.textContent="Link copied. Paste it to your friends."; }
+    catch(e){ out.textContent="Share this link: "+SURVEY_URL; }
+  });
 }
 
 function next(){
