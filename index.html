@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gen Z Bites – A 6-minute food & social media survey</title>
+<meta name="description" content="An anonymous MBA research survey for 18–29 year olds on how Instagram and YouTube shape what you order from KFC, McDonald's, Burger King, Chinese Wok, Wow! Momo and Jumboking.">
+<meta name="theme-color" content="#120b08">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#120b08;--bg2:#1d120d;--ink:#fff3e6;--mute:#b9a493;--mus:#ffc629;--red:#ff4a2b;--line:rgba(255,243,230,.14);--glass:rgba(255,243,230,.06)}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Manrope,system-ui,sans-serif;overflow:hidden}
+h1,h2,.disp{font-family:Unbounded,system-ui,sans-serif;font-weight:700;line-height:1.05;margin:0;letter-spacing:-.5px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--mus);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+/* ambient background */
+.amb{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.glow{position:absolute;border-radius:50%;filter:blur(80px);opacity:.55;animation:drift 18s ease-in-out infinite alternate}
+.g1{width:520px;height:520px;background:#ff4a2b;left:-160px;top:-120px}
+.g2{width:460px;height:460px;background:#ffb300;right:-140px;bottom:-140px;animation-delay:-6s;opacity:.35}
+.g3{width:300px;height:300px;background:#8a2be2;right:20%;top:30%;opacity:.12;animation-delay:-11s}
+@keyframes drift{to{transform:translate(60px,40px) scale(1.15)}}
+.grain{position:absolute;inset:0;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.food{position:absolute;opacity:.9;filter:drop-shadow(0 20px 30px rgba(0,0,0,.5));animation:float 7s ease-in-out infinite;transition:transform .8s cubic-bezier(.2,.8,.2,1),opacity .6s}
+@keyframes float{50%{translate:0 -18px;rotate:4deg}}
+.f1{left:6%;top:16%;width:96px}.f2{right:7%;top:12%;width:84px;animation-delay:-2s}
+.f3{left:9%;bottom:14%;width:80px;animation-delay:-4s}.f4{right:10%;bottom:18%;width:92px;animation-delay:-1s}
+body.inq .food{opacity:.16}
+@media(max-width:700px){.f1{left:-20px;top:9%;width:70px}.f2{right:-14px;top:7%;width:62px}.f3,.f4{display:none}}
+</style>
+<div class="amb" aria-hidden="true">
+  <div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div><div class="grain"></div>
+  <!-- burger -->
+  <svg class="food f1" viewBox="0 0 120 110"><path d="M12 50C12 24 34 8 60 8s48 16 48 42z" fill="#f0a23a"/><g fill="#fff3e6"><ellipse cx="42" cy="26" rx="3.5" ry="2"/><ellipse cx="62" cy="20" rx="3.5" ry="2"/><ellipse cx="80" cy="28" rx="3.5" ry="2"/><ellipse cx="52" cy="38" rx="3.5" ry="2"/><ellipse cx="72" cy="39" rx="3.5" ry="2"/></g><path d="M8 56q13 9 26 0t26 0 26 0 26 0v7H8z" fill="#6cc24a"/><rect x="9" y="62" width="102" height="8" rx="3" fill="#ff4a2b"/><rect x="6" y="70" width="108" height="15" rx="7.5" fill="#5a2d17"/><path d="M10 85h100v6c0 10-22 16-50 16s-50-6-50-16z" fill="#f0a23a"/></svg>
+  <!-- fries -->
+  <svg class="food f2" viewBox="0 0 100 120"><g fill="#ffd23f"><rect x="22" y="8" width="9" height="60" rx="3" transform="rotate(-8 26 40)"/><rect x="36" y="2" width="9" height="66" rx="3"/><rect x="50" y="6" width="9" height="62" rx="3" transform="rotate(5 54 40)"/><rect x="63" y="10" width="9" height="58" rx="3" transform="rotate(10 67 40)"/></g><path d="M14 50h72l-9 64H23z" fill="#ff4a2b"/><path d="M14 50h72l-2 12H16z" fill="#d93a1f"/><circle cx="50" cy="84" r="12" fill="#ffc629"/></svg>
+  <!-- momo -->
+  <svg class="food f3" viewBox="0 0 110 90"><ellipse cx="55" cy="78" rx="50" ry="8" fill="#000" opacity=".25"/><path d="M10 70c0-28 20-50 45-50s45 22 45 50z" fill="#f7ead8"/><path d="M55 20c-6 10-6 22 0 34M55 20c-14 6-22 18-24 32M55 20c14 6 22 18 24 32M55 20c-22 8-34 26-36 44M55 20c22 8 34 26 36 44" stroke="#dcc6a8" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="55" cy="18" r="6" fill="#efe0c8"/></svg>
+  <!-- bucket -->
+  <svg class="food f4" viewBox="0 0 110 120"><g fill="#c9772f"><ellipse cx="34" cy="26" rx="16" ry="20"/><ellipse cx="58" cy="18" rx="17" ry="21"/><ellipse cx="80" cy="28" rx="15" ry="19"/></g><path d="M12 40h86l-10 76H22z" fill="#fff3e6"/><g fill="#ff4a2b"><path d="M24 40h12l-4 76h-8z"/><path d="M49 40h12v76H49z"/><path d="M74 40h12l-6 76h-8z"/></g><rect x="9" y="36" width="92" height="9" rx="4" fill="#fff3e6"/></svg>
+</div>
+
+<style>
+.top{position:fixed;inset:0 0 auto;z-index:3;padding:18px 22px;display:flex;align-items:center;gap:16px}
+.brand{font-family:Unbounded;font-weight:900;font-size:16px;letter-spacing:.2px;display:flex;align-items:center;gap:8px}
+.brand b{width:22px;height:22px;border-radius:7px;background:linear-gradient(135deg,var(--mus),var(--red));display:inline-block;box-shadow:0 0 18px rgba(255,74,43,.6)}
+.track{flex:1;height:3px;background:var(--line);border-radius:9px;overflow:hidden;opacity:0;transition:opacity .5s}
+body.inq .track{opacity:1}
+.track i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--mus),var(--red));box-shadow:0 0 12px var(--red);transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.snd{display:flex;align-items:flex-end;gap:3px;height:28px;width:34px;padding:6px 7px;border-radius:9px;border:1px solid var(--line);background:var(--glass)}
+.snd[hidden]{display:none}
+.snd span{flex:1;background:var(--mus);border-radius:2px;height:40%;animation:eqb .9s ease-in-out infinite alternate}
+.snd span:nth-child(2){animation-delay:-.3s}.snd span:nth-child(3){animation-delay:-.6s}
+.snd.off span{animation:none;height:20%;background:var(--mute)}
+@keyframes eqb{to{height:100%}}
+.eq{display:flex;align-items:flex-end;gap:6px;height:56px;margin-bottom:22px}.eq i{width:10px;border-radius:4px;background:linear-gradient(var(--mus),var(--red));height:30%;animation:eqb .7s ease-in-out infinite alternate}.eq i:nth-child(2){animation-delay:-.2s}.eq i:nth-child(3){animation-delay:-.45s}.eq i:nth-child(4){animation-delay:-.1s}.eq i:nth-child(5){animation-delay:-.6s}
+.count{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums;opacity:0;transition:opacity .5s}
+body.inq .count{opacity:1}
+</style>
+<div class="top"><div class="brand"><b></b>Gen Z Bites</div><div class="track"><i id="bar"></i></div><div class="count" id="count"></div><button class="snd" id="snd" type="button" aria-label="Mute music" hidden><span></span><span></span><span></span></button></div>
+
+<style>
+.stage{position:relative;z-index:2;height:100%;display:grid;place-items:center;padding:84px 22px 110px;overflow-y:auto}
+.card{width:100%;max-width:680px}
+.in{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.out{animation:leave .35s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(40px);filter:blur(6px)}}
+@keyframes leave{to{opacity:0;transform:translateY(-40px);filter:blur(6px)}}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--mus);margin-bottom:16px}
+.kick::before{content:"";width:22px;height:2px;background:var(--mus)}
+.qt{font-family:Unbounded;font-weight:500;font-size:clamp(22px,4.2vw,32px);line-height:1.2;margin:0 0 8px;letter-spacing:-.3px}
+.sub{color:var(--mute);margin:0 0 22px;font-size:15px}
+.opts{display:grid;gap:10px;margin-top:22px}
+.opts.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.opt{position:relative;display:flex;align-items:center;gap:14px;text-align:left;padding:15px 18px;min-height:56px;border-radius:16px;background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:transform .2s,border-color .2s,background .2s;animation:rise .55s cubic-bezier(.2,.8,.2,1) both;overflow:hidden}
+.opt:hover{border-color:rgba(255,198,41,.6);transform:translateX(4px)}
+.opt .k{flex:none;width:28px;height:28px;border-radius:8px;border:1px solid var(--line);display:grid;place-items:center;font-size:12px;font-weight:700;color:var(--mute);transition:.2s}
+.opt[aria-pressed=true]{background:linear-gradient(135deg,rgba(255,198,41,.22),rgba(255,74,43,.22));border-color:var(--mus)}
+.opt[aria-pressed=true] .k{background:var(--mus);color:#1a0f08;border-color:var(--mus)}
+.opt[aria-pressed=true]::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.18) 50%,transparent 70%);animation:sheen .8s ease}
+@keyframes sheen{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+.scale{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:26px}
+.scale .opt{flex-direction:column;justify-content:center;text-align:center;gap:8px;padding:16px 6px;font-size:13px;font-weight:600;line-height:1.2}
+.scale .opt:hover{transform:translateY(-4px)}
+.scale .opt .k{width:34px;height:34px;font-size:14px}
+.ends{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:10px}
+@media(max-width:520px){.scale.n5 .opt span:not(.k){display:none}.scale .opt{padding:14px 4px}.opts.two{grid-template-columns:1fr}}
+.gl{display:grid;gap:10px;margin-top:18px}
+.gr{padding:14px 16px;border-radius:16px;background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);animation:rise .55s cubic-bezier(.2,.8,.2,1) both;transition:border-color .2s,opacity .3s}
+.gr.done{opacity:.75;border-color:rgba(255,198,41,.35)}.gr.miss{border-color:#ff8a73}
+.gt{font-weight:600;font-size:15px;margin-bottom:10px;line-height:1.35}
+.gp{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:6px}
+.pp{min-height:40px;border-radius:10px;border:1px solid var(--line);background:transparent;font-weight:700;font-size:13px;transition:background .2s,transform .15s}
+.pp:hover{transform:translateY(-2px);border-color:rgba(255,198,41,.6)}
+.pp[aria-pressed=true]{background:linear-gradient(135deg,var(--mus),var(--red));color:#1a0f08;border-color:transparent}
+.key{font-size:12.5px;color:var(--mus);margin-top:4px}
+.stage .qt+.gl{margin-top:14px}
+select,textarea{width:100%;margin-top:22px;font:inherit;font-size:17px;color:var(--ink);background:var(--glass);border:1px solid var(--line);border-radius:16px;padding:16px;backdrop-filter:blur(12px)}
+select option{color:#111}
+textarea{min-height:140px;resize:vertical}
+.err{color:#ff8a73;font-size:14px;font-weight:600;margin-top:14px;min-height:20px}
+.shake{animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+/* intro + section cards */
+.hero h1{font-size:clamp(40px,9vw,84px);font-weight:900}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--mus),var(--red));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mute);font-size:18px;max-width:520px;margin:22px 0 30px}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
+.meta span{padding:8px 14px;border:1px solid var(--line);border-radius:99px;font-size:13px;color:var(--ink);background:var(--glass)}
+.part .num{font-family:Unbounded;font-weight:900;font-size:clamp(70px,16vw,140px);line-height:.9;background:linear-gradient(180deg,var(--mus),rgba(255,74,43,.2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.part h2{font-size:clamp(30px,6vw,52px);margin:10px 0 12px}
+.part p{color:var(--mute);margin:0}
+.burst{position:relative;width:150px;height:150px;margin-bottom:10px}
+.burst b{position:absolute;inset:0;border-radius:50%;border:2px solid var(--mus);opacity:0;animation:ring 1.4s cubic-bezier(.2,.8,.2,1) both}
+.burst b:nth-child(2){animation-delay:.18s;border-color:var(--red)}.burst b:nth-child(3){animation-delay:.36s}
+@keyframes ring{0%{transform:scale(.2);opacity:1}100%{transform:scale(1.5);opacity:0}}
+.burst .pop{position:absolute;left:22%;top:18%;width:56%;animation:popin .9s cubic-bezier(.3,1.6,.5,1) both,float 6s 1s ease-in-out infinite;filter:drop-shadow(0 18px 30px rgba(0,0,0,.5))}
+@keyframes popin{0%{transform:scale(0) rotate(-40deg);opacity:0}100%{transform:none;opacity:1}}
+.burst em{position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-4px;border-radius:2px;background:var(--mus);transform:rotate(var(--a)) translateY(0);opacity:0;animation:spark .9s var(--d) ease-out both}
+.burst em:nth-child(odd){background:var(--red)}
+@keyframes spark{0%{opacity:1;transform:rotate(var(--a)) translateY(0)}100%{opacity:0;transform:rotate(var(--a)) translateY(-95px) scale(.4)}}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:8px 14px 8px 10px;border-radius:99px;background:var(--mus);color:#1a0f08;font-weight:700;font-size:13px;margin-bottom:14px;animation:rise .6s .5s cubic-bezier(.2,.8,.2,1) both}
+.tick{stroke-dasharray:24;stroke-dashoffset:24;animation:draw .5s .9s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.sec .num{animation:rise .7s .35s both}.sec h2{animation:rise .7s .5s both}.sec p{animation:rise .7s .65s both}
+.fine{font-size:13px;color:var(--mute);margin-top:22px;max-width:560px}
+</style>
+<main class="stage" id="stage"><div class="card" id="card"></div></main>
+
+<style>
+.dock{position:fixed;inset:auto 0 0;z-index:3;padding:16px 22px 22px;display:flex;justify-content:center;gap:10px;background:linear-gradient(0deg,var(--bg) 40%,transparent)}
+.btn{min-height:52px;padding:0 28px;border-radius:99px;border:0;font-weight:700;font-size:16px;display:inline-flex;align-items:center;gap:10px;transition:transform .2s,box-shadow .2s}
+.go{background:linear-gradient(135deg,var(--mus),var(--red));color:#1a0f08;box-shadow:0 10px 30px rgba(255,74,43,.35)}
+.go:hover{transform:translateY(-2px);box-shadow:0 14px 40px rgba(255,74,43,.5)}
+.go:disabled{opacity:.6;cursor:wait}
+.ghost{background:var(--glass);border:1px solid var(--line);color:var(--ink)}
+.hint{position:fixed;right:22px;bottom:30px;z-index:3;font-size:12px;color:var(--mute)}
+@media(max-width:700px){.hint{display:none}}
+canvas#fx{position:fixed;inset:0;z-index:4;pointer-events:none}
+</style>
+<div class="dock"><button class="btn ghost" id="back" type="button" aria-label="Previous question">←</button><button class="btn go" id="next" type="button">Let's go →</button></div>
+<div class="hint">Tip: press <b>1–6</b> to pick, <b>Enter</b> to continue</div>
+<canvas id="fx"></canvas>
+
+<script>
+{
+const FORM="https://docs.google.com/forms/d/e/1FAIpQLSeDa1K5VfVpT7HfRiU_ma8-bQw28RGNeEyfuAu5AiPgsgsxzA/formResponse";
+const AG=["Strongly Disagree","Disagree","Neutral","Agree","Strongly Agree"];
+const AGL=["Strongly disagree","Disagree","Neutral","Agree","Strongly agree"];
+const BR=["KFC","Burger King","McDonald's","Chinese Wok","Wow! Momo","Jumboking"];
+const STATES=["Andhra Pradesh","Arunachal Pradesh","Assam","Bihar","Chhattisgarh","Goa","Gujarat","Haryana","Himachal Pradesh","Jharkhand","Karnataka","Kerala","Madhya Pradesh","Maharashtra","Manipur","Meghalaya","Mizoram","Nagaland","Odisha","Punjab","Rajasthan","Sikkim","Tamil Nadu","Telangana","Tripura","Uttar Pradesh","Uttarakhand","West Bengal","Andaman and Nicobar Islands","Chandigarh","Dadra and Nagar Haveli and Daman and Diu","Delhi","Jammu and Kashmir","Ladakh","Lakshadweep","Puducherry"];
+
+// Steps. page = Google Forms section index (needed for pageHistory)
+const steps=[];
+const add=(page,kick,q)=>steps.push({page,kick,...q});
+const part=(n,h,p)=>steps.push({k:"part",n,h,p});
+const mc=(id,t,o,x={})=>({k:"mc",id,t,o,...x});
+const cb=(id,t,o,x={})=>({k:"cb",id,t,o,...x});
+const rows=(page,kick,t,list,o,x={})=>add(page,kick,{k:"grid",gid:"g"+list[0][0],t,rows:list,o,...x});
+
+steps.push({k:"music"});
+steps.push({k:"intro"});
+add(0,"Consent",mc(307214319,"Happy to take part?",["Yes, I agree","No"],{stop:"No",sub:"This survey is part of an MBA research project by Dibesh Dinesan at Symbiosis School for Online and Digital Learning, Pune. You don't share your name, number or email. Answers are confidential and used only for this project. Taking part is voluntary."}));
+add(1,"Quick check",mc(1576749464,"Are you between 18 and 29 years old?",["Yes","No"],{stop:"No"}));
+add(2,"Quick check",mc(443181409,"Do you use Instagram or YouTube at least once a week?",["Yes","No"],{stop:"No"}));
+part("01","About you","A few basics. Nothing that identifies you.");
+add(3,"About you",mc(336367411,"Your age group?",["18–20","21–23","24–26","27–29"]));
+add(3,"About you",mc(779936942,"Gender",["Male","Female","Prefer not to say","Other"]));
+add(3,"About you",{k:"sel",id:827961274,t:"Which State or UT do you live in?",o:STATES});
+add(3,"About you",mc(223698229,"Where do you live?",["Metro city (e.g., Mumbai, Delhi, Bengaluru, Chennai, Kolkata, Hyderabad, Pune, Ahmedabad)","Other large city (Tier 2)","Small city or town (Tier 3)","Village"]));
+add(3,"About you",mc(1179441658,"What do you do?",["Student","Working professional","Working and studying","Self-employed / business","Other"]));
+add(3,"About you",mc(704720438,"Monthly income or pocket money",["Below ₹10,000","₹10,000–25,000","₹25,001–50,000","Above ₹50,000"]));
+add(3,"About you",mc(1805617951,"How often do you eat at or order from a quick-service restaurant?",["Once a week or more","2–3 times a month","Once a month","Less than once a month"],{sub:"Such as KFC, McDonald's, Burger King, Chinese Wok, Wow! Momo or Jumboking"}));
+add(3,"About you",cb(1331567637,"How do you usually buy from them?",["Dine-in","Takeaway","Delivery apps (Zomato, Swiggy)","The brand's own app or website"],{sub:"Pick all that apply"}));
+part("02","Your scroll life","How you use Instagram and YouTube.");
+add(4,"Scroll life",mc(1824774286,"Which platforms do you use?",["Instagram only","YouTube only","Both Instagram and YouTube"]));
+add(4,"Scroll life",mc(1275544960,"Daily time on Instagram + YouTube together?",["Less than 1 hour","1–2 hours","2–4 hours","More than 4 hours"]));
+add(4,"Scroll life",cb(398589110,"What do you watch the most?",["Instagram Reels","YouTube Shorts","Instagram Stories","Feed posts / carousels","Long YouTube videos","Food reviews by influencers or bloggers"],{sub:"Choose up to two",max:2}));
+add(4,"Scroll life",mc(1513189517,"Do you follow any food influencers or food bloggers?",["Yes","No"]));
+add(4,"Scroll life",cb(109180914,"Which of these brands do you follow?",BR.concat(["None of these"]),{sub:"On Instagram or YouTube. Pick all that apply"}));
+part("03","Brands on your feed","Think about the last one month.");
+rows(5,"Seen in the last month","How often did you see each brand's content on Instagram or YouTube?",[[1174249268,"KFC"],[1256376590,"Burger King"],[1368713271,"McDonald's"],[1244447857,"Chinese Wok"],[1055765039,"Wow! Momo"],[687172249,"Jumboking"]],["Never","Rarely","Sometimes","Often"]);
+add(5,"Your feed",mc(1686448885,"Which QSR content grabs your attention most?",["Offers, discounts and combo deals","New menu launch videos","Influencer or food blogger reviews","Funny or trending posts and memes","Customer reviews and comments","Contests and giveaways"]));
+add(5,"Your feed",mc(94413737,"Ever bought from a QSR brand mainly because of something you saw on Instagram or YouTube?",["Yes, many times","Yes, once or twice","No","Not sure"]));
+rows(5,"Next one month","How likely are you to buy from each brand in the next one month?",[[1655215994,"KFC"],[1715488946,"Burger King"],[1125563959,"McDonald's"],[1789344032,"Chinese Wok"],[1090726050,"Wow! Momo"],[2044784132,"Jumboking"]],["1","2","3","4","5"],{ends:["Not at all likely","Very likely"]});
+part("04","Your take","Think about the posts, Reels and Shorts of these six brands. How much do you agree?");
+const L=(t,list)=>rows(6,t,"How much do you agree?",list,AG,{lab:AGL});
+L("Brand content",[[541963405,"The posts, Reels and Shorts of these QSR brands are interesting to watch."],[1602151680,"Their content gives me useful information about new menu items, prices and offers."],[2096402296,"The food shown in their posts and videos makes me want to try it."],[207842295,"Their content keeps up with current trends, memes and festivals."],[94809587,"The content these brands post matches my taste and interests."]]);
+L("Influencers",[[593299068,"I trust food influencers when they review products of these QSR brands."],[549238348,"The food influencers I follow seem to know what they are talking about."],[709369269,"When an influencer I follow recommends a QSR item, I feel like trying it."],[915563321,"Influencer reviews help me decide what to order."],[1630848372,"I feel an influencer's opinion is honest even when the post is sponsored."]]);
+L("Engagement",[[1262814897,"I like, comment on or save posts of these QSR brands."],[81427339,"I share these brands' posts or Reels with my friends."],[228572276,"I take part in contests, polls, quizzes or challenges run by these brands."],[1575849521,"I spend time watching or reading content posted by these brands."],[1686903189,"I talk about these brands' posts with my friends, online or offline."]]);
+L("Brand interaction",[[675312480,"These brands reply to customer comments and questions on social media."],[431835901,"It is easy to share my opinion or feedback with these brands through social media."],[629062666,"These brands handle customer complaints on social media properly."],[1635871012,"I feel these brands listen to what customers say on social media."]]);
+L("Buying",[[1388252369,"After seeing a QSR brand's content on Instagram or YouTube, I am likely to buy from it."],[172947977,"I would consider ordering from a QSR brand I came across on social media."],[356775441,"I intend to try new menu items that I see promoted on social media."],[929051938,"I plan to buy from at least one of these brands in the coming month."]]);
+add(7,"Last one · optional",{k:"text",id:595496288,t:"One thing QSR brands should do differently on Instagram or YouTube to win people like you?",opt:true});
+
+const qTotal=steps.filter(s=>s.id||s.gid).length;
+const ans={}; let cur=0, busy=false, sending=false;
+const $=s=>document.querySelector(s), card=$("#card");
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const sel=(id,v)=>Array.isArray(ans[id])?ans[id].includes(v):ans[id]===v;
+
+function view(s){
+  if(s.k==="music") return `<div class="hero mus"><div class="eq" aria-hidden="true">${"<i></i>".repeat(5)}</div><div class="kick">Before we start</div><h1 style="font-size:clamp(34px,7vw,64px)">Survey with a <em>soundtrack?</em></h1><p>A dark, slowed electronic track for a late-night scroll mood. You can mute it anytime from the top.</p><div class="opts two" style="max-width:520px"><button type="button" class="opt" data-music="on"><span class="k">1</span><span>Yes, play music</span></button><button type="button" class="opt" data-music="off" style="animation-delay:.08s"><span class="k">2</span><span>No, keep it quiet</span></button></div></div>`;
+  if(s.k==="intro") return `<div class="hero"><div class="kick">MBA research · Symbiosis (SSODL)</div><h1>Does a Reel make you <em>hungry?</em></h1><p>Tell us how Instagram and YouTube shape what you order from KFC, McDonald's, Burger King, Chinese Wok, Wow! Momo and Jumboking.</p><div class="meta"><span>6 minutes</span><span>Ages 18–29</span><span>100% anonymous</span></div><p class="fine">Music: Lucjo – Doomsday (Slowed), free to use</p></div>`;
+  if(s.k==="part"){
+    const pi=parseInt(s.n,10), done=pi>1?`<div class="badge"><svg viewBox="0 0 24 24" width="18"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#1a0f08" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="tick"/></svg>Part 0${pi-1} complete</div>`:`<div class="badge">Let's begin</div>`;
+    const food=document.querySelectorAll(".amb .food")[(pi-1)%4].outerHTML.replace('class="food','class="pop');
+    return `<div class="part sec"><div class="burst" aria-hidden="true"><b></b><b></b><b></b>${food}${Array.from({length:10},(_,i)=>`<em style="--a:${i*36}deg;--d:${.25+i%3*.08}s"></em>`).join("")}</div>${done}<div class="num">${s.n}</div><h2>${esc(s.h)}</h2><p>${esc(s.p)}</p></div>`;
+  }
+  const n=steps.slice(0,cur+1).filter(x=>x.id||x.gid).length;
+  let h=`<div class="kick">${esc(s.kick)}</div>`;
+
+  h+=`<h2 class="qt">${esc(s.t)}</h2>`;
+  if(s.sub && s.k!=="mc"||s.sub&&!s.stop) h+=`<p class="sub">${esc(s.sub)}</p>`;
+  if(s.stop&&s.sub) h+=`<p class="fine">${esc(s.sub)}</p>`;
+  if(s.k==="mc"||s.k==="cb"){
+    const two=s.o.length<=4&&s.o.every(o=>o.length<26);
+    h+=`<div class="opts${two?" two":""}">${s.o.map((v,i)=>`<button type="button" class="opt" style="animation-delay:${.06*i+.15}s" data-v="${esc(v)}" aria-pressed="${sel(s.id,v)}"><span class="k">${s.k==="cb"?"✓":i+1}</span><span>${esc(v)}</span></button>`).join("")}</div>`;
+  }
+  if(s.k==="sc") h+=`<div class="scale n${s.o.length}" style="--n:${s.o.length}">${s.o.map((v,i)=>`<button type="button" class="opt" style="animation-delay:${.05*i+.15}s" data-v="${esc(v)}" aria-pressed="${sel(s.id,v)}" aria-label="${esc(s.lab?s.lab[i]:v)}"><span class="k">${i+1}</span>${s.lab?`<span>${esc(s.lab[i])}</span>`:(isNaN(v)?`<span>${esc(v)}</span>`:"")}</button>`).join("")}</div>${s.ends||s.lab?`<div class="ends"><span>${esc((s.ends||s.lab)[0])}</span><span>${esc((s.ends||s.lab).at(-1))}</span></div>`:""}`;
+  if(s.k==="grid") h+=`${s.lab?`<div class="key">SD = Strongly disagree · D = Disagree · N = Neutral · A = Agree · SA = Strongly agree</div>`:s.ends?`<div class="key">1 = ${esc(s.ends[0])} · 5 = ${esc(s.ends[1])}</div>`:""}<div class="gl">${s.rows.map(([id,r],ri)=>`<div class="gr" style="animation-delay:${.06*ri+.12}s"><div class="gt">${esc(r)}</div><div class="gp" style="--n:${s.o.length}">${s.o.map((v,i)=>`<button type="button" class="pp" data-id="${id}" data-v="${esc(v)}" aria-pressed="${sel(id,v)}" aria-label="${esc(r)}: ${esc(s.lab?s.lab[i]:v)}">${s.lab?esc(["SD","D","N","A","SA"][i]):esc(v)}</button>`).join("")}</div></div>`).join("")}</div>`;
+  if(s.k==="sel") h+=`<select id="sel" aria-label="${esc(s.t)}"><option value="">Choose…</option>${s.o.map(v=>`<option${ans[s.id]===v?" selected":""}>${esc(v)}</option>`).join("")}</select>`;
+  if(s.k==="text") h+=`<textarea id="txt" aria-label="${esc(s.t)}" placeholder="Type here… or skip">${esc(ans[s.id]||"")}</textarea>`;
+  h+=`<div class="err" id="err"></div>`;
+  $("#count").textContent=`${n} / ${qTotal}`;
+  $("#bar").style.width=(n/qTotal*100)+"%";
+  return h;
+}
+
+function show(dir=1){
+  const s=steps[cur];
+  document.body.classList.toggle("inq",s.k!=="intro"&&s.k!=="music");
+  card.classList.remove("out"); card.innerHTML=view(s);
+  card.classList.remove("in"); void card.offsetWidth; card.classList.add("in");
+  $("#back").style.visibility=cur<=2?"hidden":"visible";
+  document.querySelector(".dock").style.display=s.k==="music"?"none":"";
+  $("#next").innerHTML=s.k==="intro"?"Let's go →":s.k==="part"?"Continue →":cur===steps.length-1?"Submit ✦":"Next →";
+  $("#stage").scrollTop=0;
+  if(s.k==="part"){ clearTimeout(window._pt); window._pt=setTimeout(()=>{ if(steps[cur]===s&&!busy) go(cur+1); },2600); }
+  s.k==="grid"&&card.querySelectorAll(".gr").forEach((r,i)=>ans[s.rows[i][0]]&&r.classList.add("done"));
+  s.k==="sel"&&$("#sel").addEventListener("change",e=>ans[s.id]=e.target.value);
+  s.k==="text"&&$("#txt").addEventListener("input",e=>ans[s.id]=e.target.value);
+}
+
+function go(to){
+  if(busy) return; busy=true;
+  card.classList.add("out");
+  setTimeout(()=>{cur=to;show();busy=false},300);
+}
+
+function ok(){
+  const s=steps[cur], v=ans[s.id]; let m="";
+  if(s.k==="cb"){ if(!v||!v.length) m="Pick at least one option."; else if(s.max&&v.length>s.max) m=`Please choose up to ${s.max}.`; }
+  else if(s.id&&!s.opt&&!v) m="Please choose an answer to continue.";
+  else if(s.k==="grid"){ const miss=s.rows.findIndex(([id])=>!ans[id]); if(miss>=0){ m="Please answer every line."; card.querySelectorAll(".gr")[miss].classList.add("miss"); } }
+  if(m){ $("#err").textContent=m; card.classList.remove("shake"); void card.offsetWidth; card.classList.add("shake"); }
+  return !m;
+}
+
+async function submit(stopped){
+  const b=$("#next"); b.disabled=true; b.textContent="Sending…"; sending=true;
+  const p=new URLSearchParams();
+  for(const [id,v] of Object.entries(ans)){ if(Array.isArray(v)) v.forEach(x=>p.append("entry."+id,x)); else if(v) p.append("entry."+id,v); }
+  const last=steps[cur].page;
+  p.append("pageHistory",Array.from({length:last+1},(_,i)=>i).join(","));
+  p.append("fvv","1");
+  try{ await fetch(FORM,{method:"POST",mode:"no-cors",body:p}); }
+  catch(e){ b.disabled=false; b.textContent="Try again"; sending=false; $("#err").textContent="Couldn't send. Check your connection and try again."; return; }
+  document.querySelector(".dock").style.display="none";
+  $("#bar").style.width="100%"; $("#count").textContent="Done";
+  card.classList.add("out");
+  setTimeout(()=>{
+    card.classList.remove("out");
+    card.innerHTML= stopped
+      ? `<div class="part"><h2>Thanks for stopping by.</h2><p>This one is only for 18–29 year olds who use Instagram or YouTube, so there's nothing more to answer. Have a great day.</p></div>`
+      : `<div class="part"><div class="num">✦</div><h2>Order received.</h2><p>Your answers are in. Thank you! If you have a minute, share this survey with friends aged 18–29.</p></div>`;
+    card.classList.remove("in"); void card.offsetWidth; card.classList.add("in");
+    if(!stopped) confetti();
+  },300);
+}
+
+function next(){
+  if(sending) return;
+  const s=steps[cur];
+  if((s.id||s.gid)&&!ok()) return;
+  if(s.stop&&ans[s.id]===s.stop) return submit(true);
+  if(cur===steps.length-1) return submit(false);
+  go(cur+1);
+}
+function back(){ if(cur>2&&!sending) go(cur-1-(steps[cur-1].k==="part"&&cur-2>0?1:0)); }
+
+card.addEventListener("click",e=>{
+  const mb=e.target.closest("[data-music]");
+  if(mb){ mb.setAttribute("aria-pressed","true"); if(mb.dataset.music==="on") Music.start(); setTimeout(()=>go(cur+1),350); return; }
+  const pp=e.target.closest(".pp");
+  if(pp){ const s=steps[cur]; ans[pp.dataset.id]=pp.dataset.v; const row=pp.closest(".gr"); row.classList.remove("miss"); row.classList.add("done");
+    row.querySelectorAll(".pp").forEach(o=>o.setAttribute("aria-pressed",o===pp)); $("#err").textContent="";
+    const nextRow=[...card.querySelectorAll(".gr")].find(r=>!r.classList.contains("done")&&!s.rows.some(([id])=>false));
+    if(s.rows.every(([id])=>ans[id])) setTimeout(()=>{ if(steps[cur]===s) next(); },500);
+    return; }
+  const b=e.target.closest(".opt"); if(!b) return;
+  const s=steps[cur], v=b.dataset.v;
+  if(s.k==="cb"){
+    let a=ans[s.id]||[];
+    if(v==="None of these") a=a.includes(v)?[]:[v];
+    else { a=a.filter(x=>x!=="None of these"); a=a.includes(v)?a.filter(x=>x!==v):[...a,v]; }
+    ans[s.id]=a;
+    card.querySelectorAll(".opt").forEach(o=>o.setAttribute("aria-pressed",a.includes(o.dataset.v)));
+  } else {
+    ans[s.id]=v;
+    card.querySelectorAll(".opt").forEach(o=>o.setAttribute("aria-pressed",o===b));
+    if(!s.stop||v!==s.stop) setTimeout(()=>{ if(steps[cur]===s) next(); },420);
+  }
+  $("#err").textContent="";
+});
+$("#next").addEventListener("click",next);
+$("#back").addEventListener("click",back);
+addEventListener("keydown",e=>{
+  if(e.target.tagName==="TEXTAREA"||e.target.tagName==="SELECT") { if(e.key==="Enter"&&e.target.tagName==="SELECT") next(); return; }
+  if(e.key==="Enter"&&steps[cur].k!=="music"){ e.preventDefault(); next(); }
+  const n=parseInt(e.key,10); if(n>0){ const o=card.querySelectorAll(".opt")[n-1]; o&&o.click(); }
+  if(steps[cur].k==="music") return;
+});
+
+// background track: Lucjo – Doomsday (Slowed), shared by the artist as free to use
+const Music=(()=>{
+  const a=new Audio("music.mp3"); a.loop=true; a.preload="auto"; a.volume=0;
+  let on=false, fade;
+  const ramp=(to,ms,done)=>{ clearInterval(fade); const from=a.volume, t0=performance.now(); fade=setInterval(()=>{ const k=Math.min(1,(performance.now()-t0)/ms); a.volume=from+(to-from)*k; if(k===1){clearInterval(fade); done&&done();} },40); };
+  return {
+    start(){ a.play().then(()=>ramp(.55,2500)).catch(()=>{}); on=true; const b=$("#snd"); b.hidden=false; b.classList.remove("off"); b.setAttribute("aria-label","Mute music"); },
+    stop(){ ramp(0,600,()=>a.pause()); on=false; const b=$("#snd"); b.classList.add("off"); b.setAttribute("aria-label","Play music"); },
+    toggle(){ on?this.stop():this.start(); }
+  };
+})();
+$("#snd").addEventListener("click",()=>Music.toggle());
+
+// parallax on food
+const foods=[...document.querySelectorAll(".food")];
+addEventListener("pointermove",e=>{ const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5; foods.forEach((f,i)=>f.style.transform=`translate(${x*(14+i*8)}px,${y*(14+i*8)}px)`); });
+
+// confetti
+function confetti(){
+  if(matchMedia("(prefers-reduced-motion:reduce)").matches) return;
+  const c=$("#fx"),x=c.getContext("2d"); c.width=innerWidth; c.height=innerHeight;
+  const col=["#ffc629","#ff4a2b","#fff3e6","#6cc24a","#f0a23a"];
+  const P=Array.from({length:160},()=>({x:innerWidth/2,y:innerHeight*.45,vx:(Math.random()-.5)*16,vy:Math.random()*-16-4,r:Math.random()*6+4,c:col[Math.random()*5|0],a:Math.random()*6,s:(Math.random()-.5)*.3}));
+  let t=0;(function f(){ x.clearRect(0,0,c.width,c.height); P.forEach(p=>{p.vy+=.45;p.vx*=.99;p.x+=p.vx;p.y+=p.vy;p.a+=p.s;x.save();x.translate(p.x,p.y);x.rotate(p.a);x.fillStyle=p.c;x.fillRect(-p.r/2,-p.r/4,p.r,p.r/2);x.restore();}); if(++t<180) requestAnimationFrame(f); else x.clearRect(0,0,c.width,c.height); })();
+}
+
+show();
+}
+</script>
+</body>
+</html>
